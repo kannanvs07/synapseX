@@ -1,68 +1,98 @@
 🧠 SynapseX
 
-Intelligent Seizure Monitoring & Caregiver Alert System
+Turning Smartphones into Intelligent Sensing Systems
 
-SynapseX is an intelligent healthcare technology solution designed to support people living with epilepsy through continuous health monitoring, motion tracking, potential seizure event detection, and real-time caregiver alerts.
+SynapseX is a smartphone-native intelligent monitoring solution designed to leverage the built-in hardware and software capabilities of iQOO smartphones.
 
-By integrating smart sensors, embedded systems, and mobile technology, SynapseX aims to bridge the gap between individuals and their caregivers during critical situations.
+Instead of depending entirely on additional external hardware, SynapseX explores how existing smartphone sensors can be used to understand user activity, identify unusual patterns, and deliver meaningful real-time alerts.
 
-✨ Key Features
+Our vision is to transform an everyday smartphone into an intelligent, context-aware companion.
 
-- Real-Time Health Monitoring – Monitors vital health parameters such as heart rate and SpO₂.
-- Intelligent Motion Tracking – Tracks movement and activity patterns to identify unusual activity.
-- Seizure Event Detection – Identifies potential seizure-related events using sensor data.
-- Emergency Alert System – Notifies caregivers when potential emergency events are detected.
-- Live Monitoring Dashboard – Displays health readings and monitoring status through a mobile interface.
-- Connected Healthcare – Integrates embedded hardware with mobile technology for seamless data communication.
+🚀 Core Features
 
-🏗️ System Architecture
+- Smartphone Sensor Integration – Utilizes built-in smartphone sensors to collect contextual data.
+- Motion Intelligence – Uses accelerometer and gyroscope data to understand movement and activity patterns.
+- Context Awareness – Combines available sensor information to identify unusual activity.
+- On-Device Intelligence – Processes sensor data directly on the smartphone for faster responses.
+- Smart Notifications – Delivers relevant alerts based on detected events.
+- Unified Mobile Dashboard – Displays sensor insights, activity information, and monitoring status.
 
-Hardware
+📱 How SynapseX Works on iQOO Smartphones
 
-- ESP32 Microcontroller
-- Health Monitoring Sensors
-- Motion Detection Sensors
-- Wireless Communication
+SynapseX is designed to work through Android's native sensor and application frameworks.
 
-Software
+1. Built-in Sensor Access
 
-- Android Application
-- Kotlin
-- Jetpack Compose
-- Real-Time Data Communication
+The application accesses supported smartphone sensors through Android SensorManager APIs.
 
-⚙️ Technology Stack
+Smartphone Sensor| Intended Application
+Accelerometer| Movement and sudden motion analysis
+Gyroscope| Device orientation and rotational movement
+Proximity Sensor| Near-object and interaction context
+Ambient Light Sensor| Environmental lighting context
+Microphone| Optional sound-event analysis, with permission
 
-Category| Technology
-Microcontroller| ESP32
-Mobile Development| Android
-Programming Language| Kotlin
-UI Framework| Jetpack Compose
-Connectivity| Wi-Fi
-IDE| Android Studio
+2. Intelligent Data Processing
 
-🔄 How It Works
+- Collects sensor readings in real time.
+- Analyzes movement patterns.
+- Combines multiple sensor signals.
+- Identifies unusual activity patterns.
+- Processes supported data locally on the device.
 
-1. Sensors continuously collect health and movement-related data.
-2. ESP32 processes and transmits sensor readings.
-3. The Android application receives and visualizes monitoring data.
-4. Intelligent event detection identifies potential abnormal patterns.
-5. Caregivers receive alerts when potential emergency events are detected.
+3. Smart Alert System
 
-🎯 Our Vision
+When predefined abnormal patterns are identified, SynapseX can trigger notifications and alert configured contacts through supported communication mechanisms.
 
-To make healthcare monitoring smarter, more accessible, and more responsive by combining IoT, intelligent sensing, and mobile technology.
+4. iQOO Smartphone Integration
 
-🚀 Future Scope
+The application is designed around standard Android APIs, allowing it to utilize compatible hardware sensors available on supported iQOO devices.
 
-- AI-powered seizure pattern recognition.
-- Personalized activity and health analysis.
-- Advanced wearable sensor integration.
-- Cloud-based health data analytics.
-- Enhanced emergency response and caregiver connectivity.
+Potential integrations include:
+
+- Android Sensor Framework
+- Background monitoring services
+- Android notification system
+- On-device machine learning
+- Battery-efficient sensor processing
+
+🏗️ Technology Stack
+
+Component| Technology
+Platform| Android
+Programming| Kotlin
+UI| Jetpack Compose
+Sensor Integration| Android SensorManager
+Processing| On-device intelligence
+Notifications| Android Notification APIs
+Device Integration| iQOO Android smartphones
+
+💡 What Makes SynapseX Different?
+
+Most monitoring solutions depend on dedicated wearable devices or additional hardware.
+
+SynapseX explores a different approach:
+
+Use the smartphone people already carry.
+
+By utilizing built-in sensors and intelligent software, SynapseX aims to reduce dependency on additional hardware while making smart monitoring more accessible.
+
+🔮 Future Possibilities
+
+- Advanced multi-sensor data fusion.
+- Personalized activity pattern recognition.
+- AI-powered anomaly detection.
+- Improved battery-efficient background sensing.
+- Deeper integration with smartphone hardware capabilities.
+
+🌟 Our Vision
+
+To make smartphones more than communication devices — transforming them into intelligent companions that understand context, recognize patterns, and help people respond to important situations.
 
 ---
 
 SynapseX
 
-Sense. Detect. Connect. Protect.
+Sense More. Understand Better. Act Smarter.
+
+Built for the future of intelligent smartphones.
