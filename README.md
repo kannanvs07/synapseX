@@ -1,32 +1,76 @@
-# React + TypeScript + Vite
+🧠 SynapseX
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Intelligent Seizure Monitoring & Caregiver Alert System
 
-Currently, two official plugins are available:
+SynapseX is an IoT-powered health monitoring application designed to support individuals living with epilepsy through real-time health monitoring, motion/activity tracking, and caregiver alerts.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The project aims to make seizure monitoring more accessible by connecting health-monitoring hardware with an Android application, helping caregivers stay informed about potential emergencies.
 
-## React Compiler
+🚀 Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Real-Time Health Monitoring – Displays heart rate and SpO₂ readings.
+- Motion & Activity Tracking – Monitors movement and activity patterns.
+- Seizure Event Alerts – Provides alerts when a potential seizure event is detected by the monitoring system.
+- Caregiver Notifications – Helps caregivers stay informed about detected events.
+- Live Data Communication – Exchanges monitoring data between ESP32 hardware and the Android application.
+- Android Dashboard – Provides a simple interface to view health readings and monitoring status.
 
-## Expanding the Oxlint configuration
+🏗️ System Architecture
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+SynapseX consists of two primary components:
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+1. Hardware Layer
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+- ESP32 microcontroller
+- Health-monitoring sensors
+- Motion/activity monitoring
+- Wireless communication
+
+2. Software Layer
+
+- Android application
+- Kotlin
+- Jetpack Compose
+- Real-time IP-based local network communication
+
+⚙️ Technology Stack
+
+Component| Technology
+Mobile Platform| Android
+Programming Language| Kotlin
+UI Framework| Jetpack Compose
+Microcontroller| ESP32
+Communication| Wi-Fi / Local IP
+Development Environment| Android Studio
+
+🔄 How It Works
+
+1. The monitoring hardware collects health and movement-related readings.
+2. ESP32 communicates the collected data to the Android application.
+3. The application displays real-time monitoring information.
+4. The system monitors potential seizure-related events.
+5. When an event is detected, the application provides an alert to help notify the caregiver.
+
+🎯 Project Objective
+
+To explore an accessible, connected monitoring solution that can help improve awareness and response to potential seizure-related emergencies.
+
+🔮 Future Enhancements
+
+- Intelligent seizure-pattern analysis.
+- Machine learning-based event detection.
+- Improved caregiver notification mechanisms.
+- Cloud-based monitoring and historical health data.
+- Enhanced sensor integration and wearable support.
+
+⚠️ Disclaimer
+
+SynapseX is an experimental monitoring prototype intended for educational and research purposes. It is not a clinically validated medical device and must not replace professional medical diagnosis, treatment, or emergency care.
+
+👨‍💻 Project Status
+
+Prototype under development.
+
+---
+
+SynapseX — Connecting Technology with Care.
